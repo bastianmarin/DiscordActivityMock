@@ -591,5 +591,10 @@
         "name": "ARK: Survival Ascended",
         "folder": "ARK Survival Ascended/ShooterGame/Binaries/Win64",
         "exe": "ArkAscended"
+    },
+    {
+        "name": "Silver Palace",
+        "folder": "Win64",
+        "exe": "SilverPalaceClient-Win64-Shipping"
     }
 ]
