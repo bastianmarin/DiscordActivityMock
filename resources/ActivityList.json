@@ -596,5 +596,16 @@
         "name": "Silver Palace",
         "folder": "Win64",
         "exe": "SilverPalaceClient-Win64-Shipping"
+    },
+    {
+        "name": "STRANGER THAN HEAVEN",
+        "folder": "STRANGER THAN HEAVEN",
+        "exe": "strangerthanheaven",
+        "steamManifest": {
+            "appId": "4260840",
+            "name": "STRANGER THAN HEAVEN",
+            "stateFlags": "1026",
+            "installDir": "STRANGER THAN HEAVEN"
+        }
     }
 ]
